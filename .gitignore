@@ -1,0 +1,87 @@
+# ========================
+# Python / Backend
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+Backend/venv/
+venv/
+.venv/
+env/
+
+# Flask / runtime
+instance/
+*.sqlite3
+*.db
+
+# User uploaded files (runtime data, not source)
+Backend/uploads/*
+!Backend/uploads/.gitkeep
+
+# Generated audio files (auto-created by backend)
+Backend/audio_files/*.wav
+Backend/audio_files/*.mp3
+Backend/audio_files/*.ogg
+!Backend/audio_files/.gitkeep
+
+# ========================
+# Node / Frontend
+# ========================
+Frontend/node_modules/
+node_modules/
+
+# Build output
+Frontend/dist/
+Frontend/dist-ssr/
+
+# Vite / local config
+*.local
+Frontend/.env.local
+Frontend/.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ========================
+# Environment / Secrets
+# ========================
+.env
+.env.local
+.env.production
+.env.*.local
+*.pem
+*.key
+secrets.json
+
+# ========================
+# OS / Editor
+# ========================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.sw?
+*.swp
+
+# ========================
+# Misc
+# ========================
+*.tmp
+*.bak
+.cache/
